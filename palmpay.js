@@ -32,7 +32,7 @@ const depositAmount = document.querySelector(".depositAmount");
 
 //Account balance Infomatin
 const balance_label = document.querySelector(".balance");
-
+console.log("my name");
 const userDataContainer = document.querySelector(".user_detail_data");
 // const allTable = document.querySelector(".allTable");
 
