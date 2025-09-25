@@ -30,6 +30,7 @@ const transferButton = document.querySelector("#transferButton");
 const depositButton = document.querySelector("#depositButton");
 const depositAmount = document.querySelector(".depositAmount");
 
+console.log("i am a boy");
 //Account balance Infomatin
 const balance_label = document.querySelector(".balance");
 
